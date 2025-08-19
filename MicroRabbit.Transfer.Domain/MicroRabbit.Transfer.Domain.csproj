@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <Compile Remove="EventHandlers\**" />
+	  <EmbeddedResource Remove="EventHandlers\**" />
+	  <None Remove="EventHandlers\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Folder Include="CommandHandler\" />
+		<Folder Include="Commands\" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\MicroRabbit.Domain.Core\MicroRabbit.Domain.Core.csproj" />
+	</ItemGroup>
+
+</Project>
